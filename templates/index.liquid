@@ -202,19 +202,24 @@
 </div>
 
 {% schema %}
-  {
-    "name": "t:schema.templates.index.name",
-    "description": "t:schema.templates.index.description",
-    "thumb_url": "images/theme/${lang}/index_poster.png",
-    "preview_image_urls": ["images/theme/${lang}/index_poster.png"],
-    "sub_page_templates": ["channel"],
-    "settings": [
-      {
-        "id": "description",
-        "type": "richtext",
-        "label": "t:schema.templates.index.settings.description.label",
-        "info": "t:schema.templates.index.settings.description.info"
-      }
-    ]
-  }
+{
+  "name": "t:schema.templates.index.name",
+  "description": "t:schema.templates.index.description",
+  "thumb_url": "images/theme/${lang}/index_poster.png",
+  "preview_image_urls": [
+    "images/theme/${lang}/index_poster.png"
+  ],
+  "sub_page_templates": [
+    "channel"
+  ],
+  "settings": [
+    {
+      "id": "description",
+      "type": "richtext",
+      "label": "t:schema.templates.index.settings.description.label",
+      "info": "t:schema.templates.index.settings.description.info",
+      "to_markdown": true
+    }
+  ]
+}
 {% endschema %}

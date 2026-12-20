@@ -247,19 +247,24 @@
 </script>
 
 {% schema %}
-  {
-    "name": "t:schema.templates.channel.name",
-    "description": "t:schema.templates.channel.description",
-    "thumb_url": "images/theme/${lang}/channel_poster.png",
-    "preview_image_urls": ["images/theme/${lang}/channel_poster.png"],
-    "sub_page_templates": ["page"],
-    "settings": [
-      {
-        "id": "intro",
-        "type": "textarea",
-        "label": "t:schema.templates.channel.settings.intro.label",
-        "info": "t:schema.templates.channel.settings.intro.info"
-      }
-    ]
-  }
+{
+  "name": "t:schema.templates.channel.name",
+  "description": "t:schema.templates.channel.description",
+  "thumb_url": "images/theme/${lang}/channel_poster.png",
+  "preview_image_urls": [
+    "images/theme/${lang}/channel_poster.png"
+  ],
+  "sub_page_templates": [
+    "page"
+  ],
+  "settings": [
+    {
+      "id": "intro",
+      "type": "textarea",
+      "label": "t:schema.templates.channel.settings.intro.label",
+      "info": "t:schema.templates.channel.settings.intro.info",
+      "to_markdown": true
+    }
+  ]
+}
 {% endschema %}
