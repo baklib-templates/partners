@@ -18,21 +18,21 @@ pages:
           settings:
             title: "NorthBridge Analytics"
             tagline: "Stream site behavior data to your data stack in real time."
-            logo_image_url: "images/theme/page.png"
+            logo_image_url: "images/thumbnail.png"
             partner_type: "Technology & Integration"
             region: "North America"
             partner_tier: "Gold"
-            website_url: "https://example.com"
-            action_link: "https://example.com/install"
+            website_url: "https://your-domain.invalid"
+            action_link: "https://your-domain.invalid/install"
             action_label: "Contact Us"
             body: |
               <h2>Integration overview</h2>
               <p>Use OAuth and webhooks to push Baklib site events into NorthBridge pipelines.</p>
               <ul><li>Real-time sync</li><li>Field mapping</li><li>Sandbox environment</li></ul>
             resource_links: |
-              Technical Docs|https://example.com/docs
-              Status Page|https://example.com/status
-            contact_email: "integration@example.com"
+              Technical Docs|https://your-domain.invalid/docs
+              Status Page|https://your-domain.invalid/status
+            contact_email: "integration@your-domain.invalid"
             industries: "SaaS, Enterprise Software, Developer Tools"
 
         - name: "Aurora Channel Partners"
@@ -41,19 +41,19 @@ pages:
           settings:
             title: "Aurora Channel Partners"
             tagline: "Enterprise implementation and customer success services across the Nordics."
-            logo_image_url: "images/theme/index-list.png"
+            logo_image_url: "images/theme/thumb.png"
             partner_type: "Channel & Service Provider"
             region: "Nordic"
             partner_tier: "Gold"
-            website_url: "https://example.com"
-            action_link: "mailto:sales@example.com"
+            website_url: "https://your-domain.invalid"
+            action_link: "mailto:sales@your-domain.invalid"
             action_label: ""
             body: |
               <h2>Service capabilities</h2>
               <p>Delivery across implementation, training, custom development, and go-live support.</p>
             resource_links: |
-              Case Studies|https://example.com/cases
-            contact_email: "hello@example.com"
+              Case Studies|https://your-domain.invalid/cases
+            contact_email: "hello@your-domain.invalid"
             industries: "Manufacturing, Healthcare, Public Sector"
 
         - name: "Pacific API Hub"
@@ -62,16 +62,16 @@ pages:
           settings:
             title: "Pacific API Hub"
             tagline: "APAC API aggregation and low-code connectivity."
-            logo_image_url: "images/theme/index-card.png"
+            logo_image_url: "images/logo.png"
             partner_type: "Technology & Integration"
             region: "APAC"
             partner_tier: "Silver"
-            website_url: "https://example.com"
-            action_link: "https://example.com/app"
+            website_url: "https://your-domain.invalid"
+            action_link: "https://your-domain.invalid/app"
             body: |
               <p>Connector-based integrations for common CRM and ticketing systems.</p>
             resource_links: ""
-            contact_email: "support@example.com"
+            contact_email: "support@your-domain.invalid"
             industries: "Fintech, E-commerce"
 
         - name: "Silverline Consulting"
@@ -80,13 +80,13 @@ pages:
           settings:
             title: "Silverline Consulting"
             tagline: "North America silver consulting partner focused on content operations and migration."
-            logo_image_url: "images/theme/release-guide.png"
+            logo_image_url: "images/thumbnail.png"
             partner_type: "Channel & Service Provider"
             region: "North America"
             partner_tier: "Silver"
-            website_url: "https://example.com"
-            action_link: "https://example.com/contact"
+            website_url: "https://your-domain.invalid"
+            action_link: "https://your-domain.invalid/contact"
             body: |
               <p>Workshops, content audits, and migration project management services.</p>
-            contact_email: "contact@example.com"
+            contact_email: "contact@your-domain.invalid"
             industries: "Consulting, Education"

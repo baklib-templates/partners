@@ -1,10 +1,10 @@
 site:
-  language: 'en'
+  language: ""
   settings:
     slogan: "Enterprise partner and integration ecosystem portal"
     company_name: "Example Company"
     copyright_info: "ICP No.xxxxxxxx"
-    partner_lead_email: "partners@example.com"
+    partner_lead_email: "partners@your-domain.invalid"
     partner_type: |
       Technology & Integration
       Channel & Service Provider
